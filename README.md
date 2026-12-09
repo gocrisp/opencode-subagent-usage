@@ -1,5 +1,17 @@
 # opencode-subagent-usage
 
+## Fork details
+
+This is a fork of
+[JLegends/opencode-subagent-usage](https://github.com/JLegends/opencode-subagent-usage).
+Changes from upstream:
+
+- Support OpenCode V2
+  ([JLegends/opencode-subagent-usage#2](https://github.com/JLegends/opencode-subagent-usage/pull/2))
+
+The npm package is still upstream's V1 release, so install this fork from a
+local checkout (see [Development](#development)).
+
 A TUI sidebar widget for [opencode](https://opencode.ai) that shows the rolled-up
 cost and token usage of the **subagent (child) sessions** a session spawned.
 
