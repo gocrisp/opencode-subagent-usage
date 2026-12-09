@@ -2,26 +2,15 @@
 
 ## Fork details
 
-This is gocrisp's fork of
+This is a fork of
 [JLegends/opencode-subagent-usage](https://github.com/JLegends/opencode-subagent-usage).
-Upstream supports OpenCode V1 only; this fork carries OpenCode V2 support until
-upstream merges and publishes it. Changes from upstream:
+Changes from upstream:
 
-- Migrate to the OpenCode V2 plugin API, named sidebar slots, theme tokens, and
-  `cli.json` installation
-  ([JLegends/opencode-subagent-usage#2](https://github.com/JLegends/opencode-subagent-usage/pull/2))
-- Count every child session by following `session.list` pages, and refresh on
-  V2 session events
-  ([JLegends/opencode-subagent-usage#2](https://github.com/JLegends/opencode-subagent-usage/pull/2))
-- Cancel stale refreshes when the session changes or the sidebar closes, and
-  stop double-counting duplicate child sessions
-  ([JLegends/opencode-subagent-usage#2](https://github.com/JLegends/opencode-subagent-usage/pull/2))
-- Add unit tests and an OpenTUI render smoke test
+- Support OpenCode V2
   ([JLegends/opencode-subagent-usage#2](https://github.com/JLegends/opencode-subagent-usage/pull/2))
 
-The `opencode-subagent-usage` package on npm is upstream's V1 release
-(`0.1.1`). Until upstream publishes V2 support, install this fork from a local
-checkout as described in [Development](#development).
+The npm package is still upstream's V1 release, so install this fork from a
+local checkout (see [Development](#development)).
 
 A TUI sidebar widget for [opencode](https://opencode.ai) that shows the rolled-up
 cost and token usage of the **subagent (child) sessions** a session spawned.
